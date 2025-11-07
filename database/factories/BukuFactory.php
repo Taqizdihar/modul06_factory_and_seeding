@@ -1,0 +1,20 @@
+<?php
+
+namespace Database\Factories;
+
+use Illuminate\Database\Eloquent\Factories\Factory;
+
+class BukuFactory extends Factory{
+    /**
+     * Define the model's default state.
+     *
+     * @return array<string, mixed>
+     */
+    public function definition(): array{
+        return [
+            'judul' => $this->faker->sentence(3),
+            'pengarang' => $this->faker->name,
+            'tahun_terbit' => $this->faker->year,
+        ];
+    }
+}
